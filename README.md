@@ -1,6 +1,6 @@
 # Prarthana
 
-Ram Raksha Stotram, Hanuman Chalisa and Kal Bhairav Ashtakam in Devanagari, with an English meaning beside every verse.
+Ram Raksha Stotram, Hanuman Chalisa, Kal Bhairav Ashtakam and Sankat Nashan Ganesh Stotram in Devanagari, with an English meaning beside every verse.
 
 **Sing along** listens through the browser's speech recognition (Chrome, Edge, Safari) and highlights the line being sung. Click a line or use the arrows to correct it.
 

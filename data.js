@@ -472,6 +472,85 @@ const PRAYERS = [
       },
     ],
   },
+  {
+    id: "ganesh-stotram",
+    tab: "Ganesh Stotram",
+    title: "श्री सङ्कटनाशन गणेश स्तोत्रम्",
+    author: "Narada Purana (traditional attribution)",
+    language: "Sanskrit",
+    intro:
+      "Known by its opening words, “Pranamya Shirasa Devam”, this short hymn gives twelve names of Ganesha, the remover of obstacles. The sage Narada speaks it, and it is recited to clear away troubles (“sankat nashan” means “destroyer of difficulties”).",
+    sections: [
+      {
+        heading: "Invocation",
+        verses: [
+          {
+            n: "",
+            lines: ["श्रीगणेशाय नमः ।", "नारद उवाच ।"],
+            meaning: "Salutations to Shri Ganesha. Narada said:",
+          },
+        ],
+      },
+      {
+        heading: "The Stotram",
+        verses: [
+          {
+            n: "१",
+            lines: ["प्रणम्य शिरसा देवं गौरीपुत्रं विनायकम् ।", "भक्तावासं स्मरेन्नित्यमायुष्कामार्थसिद्धये ॥१॥"],
+            meaning:
+              "Bowing my head to the god Vinayaka, son of Gauri, who dwells among his devotees, one should remember him every day for long life, fulfilled wishes and prosperity.",
+          },
+          {
+            n: "२",
+            lines: ["प्रथमं वक्रतुण्डं च एकदन्तं द्वितीयकम् ।", "तृतीयं कृष्णपिङ्गाक्षं गजवक्त्रं चतुर्थकम् ॥२॥"],
+            meaning:
+              "First, Vakratunda, of the curved trunk; second, Ekadanta, of the single tusk; third, Krishnapingaksha, of the dark and tawny eyes; fourth, Gajavaktra, of the elephant's mouth;",
+          },
+          {
+            n: "३",
+            lines: ["लम्बोदरं पञ्चमं च षष्ठं विकटमेव च ।", "सप्तमं विघ्नराजेन्द्रं धूम्रवर्णं तथाष्टमम् ॥३॥"],
+            meaning:
+              "fifth, Lambodara, of the great belly; sixth, Vikata, the formidable; seventh, Vighnarajendra, sovereign over all obstacles; eighth, Dhumravarna, the smoke-coloured;",
+          },
+          {
+            n: "४",
+            lines: ["नवमं भालचन्द्रं च दशमं तु विनायकम् ।", "एकादशं गणपतिं द्वादशं तु गजाननम् ॥४॥"],
+            meaning:
+              "ninth, Bhalachandra, who wears the moon on his forehead; tenth, Vinayaka, the supreme leader; eleventh, Ganapati, lord of Shiva's hosts; and twelfth, Gajanana, the elephant-faced.",
+          },
+          {
+            n: "५",
+            lines: ["द्वादशैतानि नामानि त्रिसन्ध्यं यः पठेन्नरः ।", "न च विघ्नभयं तस्य सर्वसिद्धिकरः प्रभुः ॥५॥"],
+            meaning:
+              "Whoever recites these twelve names at dawn, noon and dusk has no fear of obstacles, for the Lord brings every kind of success.",
+          },
+          {
+            n: "६",
+            lines: ["विद्यार्थी लभते विद्यां धनार्थी लभते धनम् ।", "पुत्रार्थी लभते पुत्रान्मोक्षार्थी लभते गतिम् ॥६॥"],
+            meaning:
+              "One who seeks learning gains learning, one who seeks wealth gains wealth, one who longs for children is blessed with them, and one who seeks liberation reaches the highest goal.",
+          },
+          {
+            n: "७",
+            lines: ["जपेद्गणपतिस्तोत्रं षड्भिर्मासैः फलं लभेत् ।", "संवत्सरेण सिद्धिं च लभते नात्र संशयः ॥७॥"],
+            meaning:
+              "Chanting this hymn to Ganapati brings its fruit within six months, and complete success within a year. Of this there is no doubt.",
+          },
+          {
+            n: "८",
+            lines: ["अष्टभ्यो ब्राह्मणेभ्यश्च लिखित्वा यः समर्पयेत् ।", "तस्य विद्या भवेत्सर्वा गणेशस्य प्रसादतः ॥८॥"],
+            meaning:
+              "Whoever writes out this hymn and offers it to eight learned brahmins gains every kind of knowledge, by the grace of Ganesha.",
+          },
+          {
+            n: "",
+            lines: ["इति श्रीनारदपुराणे सङ्कटनाशनं गणेशस्तोत्रं सम्पूर्णम् ॥"],
+            meaning: "Thus ends the Sankat Nashan hymn to Ganesha, from the Narada Purana.",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 if (typeof module !== "undefined") module.exports = PRAYERS;

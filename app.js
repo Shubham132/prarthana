@@ -95,11 +95,11 @@ function setScript(next) {
 }
 
 function renderPlayerControls(prayer) {
-  const { embed, id } = prayer.video;
   closePlayer();
-  $("listen").hidden = !embed;
-  $("youtube").hidden = embed;
-  $("youtube").href = `https://www.youtube.com/watch?v=${id}`;
+  const video = prayer.video;
+  $("listen").hidden = !video || !video.embed;
+  $("youtube").hidden = !video || video.embed;
+  if (video) $("youtube").href = `https://www.youtube.com/watch?v=${video.id}`;
 }
 
 function closePlayer() {
